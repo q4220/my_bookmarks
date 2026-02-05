@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Bookmarks</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="container">
+            <h1>_bookmarks</h1>
+            <div class="nav-link"><a href="x_books_index.html">x bookmarks →</a></div>
+
+            <div id="error" class="error" style="display: none"></div>
+
+            <div class="categories">
+                <div class="search-container">
+                    <input type="text" id="search" class="search-box" placeholder="search..." />
+                    <button class="toggle-categories" onclick="toggleCategories()">filters</button>
+                </div>
+                <div id="categories" class="categories-list"></div>
+            </div>
+
+            <div class="bookmarks" id="bookmarks"></div>
+            <div id="empty" class="empty">no bookmarks</div>
+        </div>
+
+        <div id="modal" class="modal">
+            <div class="modal-content">
+                <h2>change category</h2>
+                <div class="form-group">
+                    <label>new category</label>
+                    <input type="text" id="newCategory" placeholder="enter category" />
+                </div>
+                <div class="modal-buttons">
+                    <button class="btn" onclick="saveCategory()">save</button>
+                    <button class="btn btn-delete" onclick="closeModal()">cancel</button>
+                </div>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
